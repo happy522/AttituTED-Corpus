@@ -1,0 +1,20 @@
+Test,Subset,Chi2,df,p,Cramers_V,N,min_expected,Significant,Effect size
+Gender × Attitude,English original,2.438,2,0.2956,0.037,1810,50.02,No,Negligible
+Gender × Attitude,German original,9.822,2,0.0074,0.093,1137,41.22,Yes,Negligible
+Language × Attitude,Gender = Female,13.981,2,0.0009,0.104,1281,41.27,Yes,Small
+Language × Attitude,Gender = Male,11.662,2,0.0029,0.084,1666,39.8,Yes,Negligible
+Language × Gender × Attitude (3-way),EN + DE originals,11.259,2,0.0036,,2947,,Yes,
+Domain × Attitude,English original,101.837,20,0.0,0.168,1810,5.98,Yes,Small
+Domain × Attitude,German original,71.279,20,0.0,0.177,1137,5.07,Yes,Small
+Language × Attitude,Domain = Art,1.461,2,0.4817,0.078,239,4.98,No,Negligible
+Language × Attitude,Domain = Business,29.485,2,0.0,0.305,316,12.36,Yes,Moderate
+Language × Attitude,Domain = Education,1.062,2,0.5879,0.061,281,4.07,No,Negligible
+Language × Attitude,Domain = Entertainment,1.648,2,0.4386,0.084,235,15.34,No,Negligible
+Language × Attitude,Domain = History,8.939,2,0.0115,0.232,166,3.76,Yes,Small
+Language × Attitude,Domain = Medicine,9.66,2,0.008,0.188,272,10.92,Yes,Small
+Language × Attitude,Domain = Philosophy,28.546,2,0.0,0.254,443,9.68,Yes,Small
+Language × Attitude,Domain = Politics and Law,0.624,2,0.7318,0.053,219,2.59,No,Negligible
+Language × Attitude,Domain = Psychology,0.19,2,0.9094,0.024,325,11.09,No,Negligible
+Language × Attitude,Domain = Science,2.405,2,0.3004,0.102,232,1.44,No,Small
+Language × Attitude,Domain = Technology,0.816,2,0.665,0.061,219,3.82,No,Negligible
+Language × Domain × Attitude (3-way),EN + DE originals,70.825,20,0.0,,2947,,Yes,

@@ -1,0 +1,7 @@
+Source,Attitude_type,min_%,min_domain,max_%,max_domain,spread_pp,SD_pp
+English original,Affect,1.1,History,14.4,Entertainment,13.3,5.1
+English original,Appreciation,62.6,Psychology,86.4,History,23.8,6.9
+English original,Judgement,10.5,Medicine,26.1,Psychology,15.6,5.9
+German original,Affect,0.0,Science,16.9,Philosophy,16.9,5.3
+German original,Appreciation,59.5,Business,82.7,Politics and Law,23.2,8.5
+German original,Judgement,13.6,Politics and Law,37.3,Business,23.7,6.9
